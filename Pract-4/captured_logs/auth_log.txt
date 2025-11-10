@@ -1,0 +1,2 @@
+2025-11-10 09:34:39 [INFO] User login successful
+2025-11-10 09:34:39 [WARN] Failed login attempt

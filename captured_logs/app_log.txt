@@ -1,0 +1,2 @@
+2025-11-10 09:32:23 [INFO] Application started
+2025-11-10 09:32:23 [ERROR] Application crashed

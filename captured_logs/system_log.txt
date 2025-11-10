@@ -1,0 +1,2 @@
+2025-11-10 09:32:23 [INFO] System started
+2025-11-10 09:32:23 [ERROR] Disk space low
